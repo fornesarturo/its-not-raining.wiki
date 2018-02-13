@@ -1,0 +1,1 @@
+In the kingdom of the flora, a fire spirit, foreign to this land, suffers as the natives try to bring forth a drizzle. The fire spirit, made from the flames of eternity is weak to the millenary drizzle—**duh**—. It's in *Peril of Drizzle*.
