@@ -1,3 +1,2 @@
-Welcome to the _It's not raining_ wiki!
-
+# Welcome to the _It's not raining_ wiki!
 
