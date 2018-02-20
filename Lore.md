@@ -1,1 +1,3 @@
 In the kingdom of the flora, a fire spirit, foreign to this land, suffers as the natives try to bring forth a drizzle. The fire spirit, made from the flames of eternity is weak to the millenary drizzle—**duh**. It's in *Peril of Drizzle*.
+
+Armed with the hidden powers of its people, the fire spirit must venture into a killing frenzy of the natives—picture Mexico, circa 1520—in an effort to thwart their ritual.
